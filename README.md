@@ -46,54 +46,76 @@ Review Engine → 5-star review request (timed by job type)
 ## Setup
 
 ### Step 1: Install Claude Code
+
 macOS, Linux, or WSL:
+
 ```bash
 curl -fsSL https://claude.ai/install.sh | bash
 ```
+
 Windows PowerShell:
+
 ```powershell
 irm https://claude.ai/install.ps1 | iex
 ```
+
 Claude Code needs a paid Claude plan (Pro, Max, Team, or Enterprise) or an Anthropic API key. The free Claude plan does not include it. Other install options are in the [official setup guide](https://code.claude.com/docs/en/setup).
 
-### Step 2: Clone the repo
+### Step 2: Install the skills
+
+Make a folder to work from and start Claude Code inside it.
+
+```bash
+mkdir -p ~/Documents/my-hvac-sales
+cd ~/Documents/my-hvac-sales
+claude
+```
+
+Inside Claude Code, run these two commands, one at a time:
+
+```
+/plugin marketplace add miron-tech/hvac-claude-skills
+/plugin install hvac@rankgrid-hvac
+```
+
+Restart Claude Code (type `/exit`, then `claude` again). Type `/hvac` and you'll see every skill: `/hvac:lead-recon` and the rest. You can also just ask in plain English and Claude picks the right one.
+
+To get new skills and fixes later, run `/plugin marketplace update rankgrid-hvac`.
+
+**Prefer to copy the files yourself?** Clone the repo and copy the `.claude` folder and `CLAUDE.md` into your working folder:
+
 ```bash
 git clone https://github.com/miron-tech/hvac-claude-skills.git
+cp -r hvac-claude-skills/.claude hvac-claude-skills/CLAUDE.md ~/Documents/my-hvac-sales/
 ```
 
-The tools install as real Claude Code skills in `.claude/skills/`. Start Claude Code in the folder and type `/` to see them (`/lead-recon` and the rest), or just ask in plain English and Claude picks the right one.
+Already have a `CLAUDE.md` there? Paste ours at the bottom of yours instead of overwriting it. Copied skills show up without the `hvac:` prefix (`/lead-recon`).
 
+### Step 3: Start using it
 
-### Step 3: Copy skills into your project
 ```bash
-cp -r hvac-claude-skills/.claude your-project/
-cp hvac-claude-skills/CLAUDE.md your-project/CLAUDE.md
+cd ~/Documents/my-hvac-sales
+claude
 ```
 
-### Step 4: Connect your data sources (recommended)
+Then tell Claude what you need. See [Usage Examples](#usage-examples) below. Use your own addresses and details; the ones in this guide only show the format.
 
-These skills work best when Claude can look up property data and market information on its own. Without these connections, the skills still work — Claude will just ask you to provide the data manually.
+### What you get with no API keys
 
-Add them from your terminal. `--scope user` makes them available in every project (saved in `~/.claude.json`). Use `--scope project` instead to save them in a `.mcp.json` file in your project folder; don't commit that file with your keys in it.
+Every skill works with just Claude Code. Energy costs, climate data, rebate programs, and equipment pricing come from built-in web search. Redfin and Zillow block the built-in reader, so home details (sqft, year built) come from you or the customer, or from Firecrawl if you add it. Anything Claude couldn't confirm is marked **(unverified)**.
 
-**Perplexity** — powers property research, rebate lookups, equipment pricing, and market data:
+### Optional upgrades
+
+Two API keys make the data faster and more complete: Perplexity (property research, rebates, equipment pricing, market data) and Firecrawl (sqft, year built, beds/baths, and home value from Redfin and Zillow). The skills use them automatically once they're connected. Add them from your terminal (`--scope user` makes them available in every folder):
+
 ```bash
 claude mcp add --scope user perplexity -e PERPLEXITY_API_KEY=your-key-here -- npx -y @perplexity-ai/mcp-server
-```
-Get your API key at [perplexity.ai/settings/api](https://www.perplexity.ai/settings/api)
-
-**Firecrawl** — pulls property details from Redfin and Zillow (sqft, year built, beds/baths, home value):
-```bash
 claude mcp add --scope user firecrawl -e FIRECRAWL_API_KEY=your-key-here -- npx -y firecrawl-mcp
 ```
-Get your API key at [firecrawl.dev](https://www.firecrawl.dev/)
 
-Run `claude mcp list` to confirm they're connected.
+Get keys at [perplexity.ai/settings/api](https://www.perplexity.ai/settings/api) (prepaid credits, about $5 to start) and [firecrawl.dev](https://www.firecrawl.dev/) (free tier). Restart Claude Code, then type `/mcp` to check they're connected. You need [Node.js](https://nodejs.org/) installed for `npx`.
 
 Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme
-
-### Step 5: Start using
-Open Claude Code in your project folder. The skills are ready — just tell Claude what you need.
 
 ---
 

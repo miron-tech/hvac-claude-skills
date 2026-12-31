@@ -1,0 +1,16 @@
+{
+  "name": "rankgrid-hvac",
+  "description": "RankGrid's free Claude Code skills: hvac pack.",
+  "owner": {
+    "name": "RankGrid",
+    "url": "https://rankgrid.ai"
+  },
+  "plugins": [
+    {
+      "name": "hvac",
+      "source": "./",
+      "description": "Claude Code skills for HVAC contractors: 60-second lead research, Good-Better-Best quotes with rebates and financing, sales coaching, job stacking, and review generation.",
+      "category": "business"
+    }
+  ]
+}

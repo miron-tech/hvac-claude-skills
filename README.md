@@ -61,9 +61,12 @@ Claude Code needs a paid Claude plan (Pro, Max, Team, or Enterprise) or an Anthr
 git clone https://github.com/miron-tech/hvac-claude-skills.git
 ```
 
+The tools install as real Claude Code skills in `.claude/skills/`. Start Claude Code in the folder and type `/` to see them (`/lead-recon` and the rest), or just ask in plain English and Claude picks the right one.
+
+
 ### Step 3: Copy skills into your project
 ```bash
-cp -r hvac-claude-skills/.claudeskills your-project/.claudeskills
+cp -r hvac-claude-skills/.claude your-project/
 cp hvac-claude-skills/CLAUDE.md your-project/CLAUDE.md
 ```
 

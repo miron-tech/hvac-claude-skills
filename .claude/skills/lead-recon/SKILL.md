@@ -410,7 +410,7 @@ DEFAULT → Fast Mode with WARM classification
 
 > This skill works standalone — paste an address and get a speed response. But if you're running the RankGrid platform, new leads trigger recon automatically. The speed response sends before you even see the notification. Lead classification, property data, and upsell signals attach to the contact record so your whole team sees it.
 >
-> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-lead-recon
 
 ---
 

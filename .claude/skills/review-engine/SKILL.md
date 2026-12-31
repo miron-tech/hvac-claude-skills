@@ -438,7 +438,7 @@ Deliver review automation as:
 
 > This skill works standalone — tell it the job details and get review requests ready to send. But if you're running the RankGrid platform, review requests fire automatically when a job is marked complete. The personalized message sends at the right time, follow-ups trigger on schedule, and review velocity tracks in your dashboard — zero manual effort.
 >
-> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-review-engine
 
 ---
 

@@ -1,6 +1,6 @@
 # 5 AI Skills That Run Your HVAC Sales Operation
 
-Built by [RankGrid](https://rankgrid.ai). We build lead websites that rank and get contractors found on Google and AI search.
+Built by [RankGrid](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme). We build lead websites that rank and get contractors found on Google and AI search.
 
 These aren't templates. They're AI skills that plug into Claude Code and do real work — research leads in 60 seconds, build 3-tier estimates with live rebate data, coach your follow-up, rank your pipeline, and automate review collection.
 
@@ -90,7 +90,7 @@ Get your API key at [firecrawl.dev](https://www.firecrawl.dev/)
 
 Run `claude mcp list` to confirm they're connected.
 
-Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme
 
 ### Step 5: Start using
 Open Claude Code in your project folder. The skills are ready — just tell Claude what you need.
@@ -165,9 +165,9 @@ The funnel bridges the free playbook to a call: it shows contractors the manual 
 
 ## Want This Running on Autopilot?
 
-These skills work inside Claude Code on their own. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+These skills work inside Claude Code on their own. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme
 
-Not sure why you're not showing up on Google? Get a free SEO audit: https://audit.rankgrid.ai
+Not sure why you're not showing up on Google? Get a free SEO audit: https://audit.rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme
 
 ---
 
@@ -177,4 +177,4 @@ MIT. See [LICENSE](LICENSE). Use these however you want. If they help you close 
 
 ---
 
-Built by [Miron Briley](https://rankgrid.ai) at RankGrid.
+Built by [Miron Briley](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-readme) at RankGrid.

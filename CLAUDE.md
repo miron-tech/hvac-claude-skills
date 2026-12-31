@@ -118,4 +118,4 @@ Book a call → done-for-you setup
 - [ ] Post first social hook
 
 ## Built by RankGrid
-Built by [RankGrid](https://rankgrid.ai). We build lead websites that rank and get contractors found on Google and AI search. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+Built by [RankGrid](https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-claude-md). We build lead websites that rank and get contractors found on Google and AI search. Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-claude-md

@@ -403,7 +403,7 @@ Deliver coaching as:
 
 > This skill works standalone — paste a conversation and get coaching. But if you're running the RankGrid platform, unsold estimates surface automatically at Day 3, Day 7, and Day 14 — with the follow-up message pre-drafted and ready to send in one click. No estimates fall through the cracks because you forgot to follow up.
 >
-> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-sales-coach
 
 ---
 

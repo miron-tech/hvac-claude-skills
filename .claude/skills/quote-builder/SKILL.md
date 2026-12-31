@@ -528,7 +528,7 @@ Deliver estimates as:
 
 > This skill works standalone — give it a property and job type, get back a complete 3-tier estimate. But if you're running the RankGrid platform, the estimate saves directly to the contact record with all three tiers, rebates, and financing options attached. When the customer calls back, your whole team sees what was quoted — no digging through emails or notebooks.
 >
-> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-quote-builder
 
 ---
 

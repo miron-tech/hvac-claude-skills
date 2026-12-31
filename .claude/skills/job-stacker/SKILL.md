@@ -378,7 +378,7 @@ Deliver pipeline analysis as:
 
 > This skill works standalone — paste your pipeline and get a ranked action plan. But if you're running the RankGrid platform, your pipeline loads automatically. Just say "stack my jobs" and it reads live data — open estimates, lead sources, last contact dates, follow-up status — all without typing a thing. Pipeline health flags update in real time.
 >
-> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai
+> Want this connected to a CRM with automated follow-up? That's what the RankGrid platform does: https://rankgrid.ai?utm_source=github&utm_medium=claude-skills&utm_content=hvac-job-stacker
 
 ---
 

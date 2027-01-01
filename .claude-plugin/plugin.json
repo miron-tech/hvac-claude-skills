@@ -1,6 +1,6 @@
 {
   "name": "hvac",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Claude Code skills for HVAC contractors: 60-second lead research, Good-Better-Best quotes with rebates and financing, sales coaching, job stacking, and review generation. Works with built-in web search; Perplexity and Firecrawl are optional upgrades.",
   "author": {
     "name": "RankGrid",

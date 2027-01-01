@@ -1,3 +1,5 @@
 .claude/settings.local.json
 .claude/skills/crm-connect/SKILL.md
 clients/
+# Client-only CRM Connect skill: stays local, never public
+.claudeskills/
